@@ -1,0 +1,2422 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Рекомендованная литература — Весенняя школа НИУ ВШЭ</title>
+  <meta name="description" content="Список рекомендованной литературы для участников Весенней школы «Лаборатория проектирования образовательного опыта» НИУ ВШЭ" />
+  <meta property="og:title" content="Рекомендованная литература — Весенняя школа НИУ ВШЭ" />
+  <meta property="og:description" content="Подборка книг и статей — подарок участникам Весенней школы от преподавателей магистратуры «Педагогический дизайн» НИУ ВШЭ" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+/* =============================================
+   TOKENS
+   ============================================= */
+:root, [data-theme="light"] {
+  /* Type scale */
+  --text-xs:   clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
+  --text-sm:   clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
+  --text-base: clamp(1rem,     0.95rem + 0.25vw, 1.125rem);
+  --text-lg:   clamp(1.125rem, 1rem    + 0.75vw, 1.5rem);
+  --text-xl:   clamp(1.5rem,   1.2rem  + 1.25vw, 2.25rem);
+  --text-2xl:  clamp(2rem,     1.2rem  + 2.5vw,  3.5rem);
+  --text-3xl:  clamp(2.5rem,   1rem    + 4vw,    5rem);
+
+  /* Spacing */
+  --space-1: 0.25rem; --space-2: 0.5rem;  --space-3: 0.75rem;
+  --space-4: 1rem;    --space-5: 1.25rem; --space-6: 1.5rem;
+  --space-8: 2rem;    --space-10: 2.5rem; --space-12: 3rem;
+  --space-16: 4rem;   --space-20: 5rem;   --space-24: 6rem;
+
+  /* Academic palette — deep navy + cream + gold */
+  --color-bg:              #f5f3ee;
+  --color-surface:         #f9f8f4;
+  --color-surface-2:       #fefdf9;
+  --color-surface-offset:  #eeebe3;
+  --color-surface-offset-2:#e8e4db;
+  --color-divider:         #d8d4c8;
+  --color-border:          #ccc8bc;
+
+  --color-text:            #1e1c17;
+  --color-text-muted:      #6b6860;
+  --color-text-faint:      #aaa89e;
+  --color-text-inverse:    #f5f3ee;
+
+  /* Primary: deep navy */
+  --color-primary:         #1a3a5c;
+  --color-primary-hover:   #142d47;
+  --color-primary-active:  #0e2135;
+  --color-primary-highlight: #c8d5e4;
+
+  /* Gold accent */
+  --color-gold:            #b8860b;
+  --color-gold-hover:      #9a6f09;
+  --color-gold-highlight:  #f0e8ce;
+
+  /* Radii, shadows, transitions */
+  --radius-sm: 0.375rem; --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;  --radius-xl: 1rem;
+  --shadow-sm: 0 1px 3px rgba(30,28,23,0.07);
+  --shadow-md: 0 4px 14px rgba(30,28,23,0.09);
+  --shadow-lg: 0 12px 32px rgba(30,28,23,0.12);
+  --transition: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  --content-default: 960px;
+  --content-wide: 1160px;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Source Sans 3', 'Helvetica Neue', sans-serif;
+}
+
+[data-theme="dark"] {
+  --color-bg:              #141210;
+  --color-surface:         #1a1815;
+  --color-surface-2:       #1e1c19;
+  --color-surface-offset:  #1c1a17;
+  --color-surface-offset-2:#232119;
+  --color-divider:         #2c2a25;
+  --color-border:          #38352e;
+
+  --color-text:            #e0ddd5;
+  --color-text-muted:      #8a8780;
+  --color-text-faint:      #5a5852;
+  --color-text-inverse:    #1e1c17;
+
+  --color-primary:         #6b9fc4;
+  --color-primary-hover:   #4f88b5;
+  --color-primary-active:  #3570a0;
+  --color-primary-highlight:#1e2e3b;
+
+  --color-gold:            #d4a030;
+  --color-gold-hover:      #e8b840;
+  --color-gold-highlight:  #2e2512;
+
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.25);
+  --shadow-md: 0 4px 14px rgba(0,0,0,0.35);
+  --shadow-lg: 0 12px 32px rgba(0,0,0,0.45);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --color-bg:              #141210;
+    --color-surface:         #1a1815;
+    --color-surface-2:       #1e1c19;
+    --color-surface-offset:  #1c1a17;
+    --color-surface-offset-2:#232119;
+    --color-divider:         #2c2a25;
+    --color-border:          #38352e;
+    --color-text:            #e0ddd5;
+    --color-text-muted:      #8a8780;
+    --color-text-faint:      #5a5852;
+    --color-text-inverse:    #1e1c17;
+    --color-primary:         #6b9fc4;
+    --color-primary-hover:   #4f88b5;
+    --color-primary-active:  #3570a0;
+    --color-primary-highlight:#1e2e3b;
+    --color-gold:            #d4a030;
+    --color-gold-hover:      #e8b840;
+    --color-gold-highlight:  #2e2512;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.25);
+    --shadow-md: 0 4px 14px rgba(0,0,0,0.35);
+    --shadow-lg: 0 12px 32px rgba(0,0,0,0.45);
+  }
+}
+
+/* =============================================
+   BASE
+   ============================================= */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--space-20);
+}
+
+body {
+  min-height: 100dvh;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.65;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+img, svg { display: block; max-width: 100%; height: auto; }
+ul[role="list"] { list-style: none; }
+h1,h2,h3,h4 { text-wrap: balance; line-height: 1.2; }
+p, li { max-width: 70ch; }
+@supports (text-wrap: pretty) { p, li { text-wrap: pretty; } }
+
+a, button, [role="button"] {
+  transition: color var(--transition), background var(--transition),
+              border-color var(--transition), box-shadow var(--transition),
+              opacity var(--transition);
+}
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+::selection { background: var(--color-primary-highlight); color: var(--color-text); }
+
+.container {
+  width: 100%;
+  max-width: var(--content-default);
+  margin-inline: auto;
+  padding-inline: clamp(var(--space-5), 5vw, var(--space-12));
+}
+
+/* =============================================
+   HEADER
+   ============================================= */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in oklab, var(--color-bg) 88%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: box-shadow var(--transition), border-color var(--transition),
+              background var(--transition);
+}
+.header.scrolled {
+  border-color: var(--color-divider);
+  box-shadow: var(--shadow-sm);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding-block: var(--space-4);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  text-decoration: none;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  flex-shrink: 0;
+}
+.logo:hover { color: var(--color-primary); }
+.logo-text { display: none; }
+@media (min-width: 480px) { .logo-text { display: block; } }
+
+.nav {
+  display: flex;
+  gap: var(--space-6);
+  margin-left: auto;
+}
+.nav-link {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.nav-link:hover { color: var(--color-primary); }
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+  cursor: pointer;
+  border: 1px solid transparent;
+  background: none;
+}
+.theme-toggle:hover {
+  color: var(--color-text);
+  background: var(--color-surface-offset);
+  border-color: var(--color-border);
+}
+
+@media (max-width: 560px) {
+  .nav { gap: var(--space-3); }
+  .nav-link { font-size: var(--text-xs); }
+}
+
+/* =============================================
+   HERO
+   ============================================= */
+.hero {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero-pattern {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 70% 30%, color-mix(in oklab, var(--color-primary) 8%, transparent) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 40% at 20% 80%, color-mix(in oklab, var(--color-gold) 6%, transparent) 0%, transparent 70%);
+}
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  padding-block: clamp(var(--space-20), 12vw, var(--space-24));
+  max-width: 820px;
+}
+.hero-eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: var(--space-6);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.hero-eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 32px;
+  height: 1px;
+  background: var(--color-gold);
+}
+.hero-title {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 400;
+  color: var(--color-text);
+  line-height: 1.1;
+  margin-bottom: var(--space-8);
+}
+.hero-title em {
+  font-style: italic;
+  color: var(--color-primary);
+}
+.hero-subtitle {
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+  max-width: 55ch;
+  line-height: 1.7;
+  margin-bottom: var(--space-10);
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-8);
+  background: var(--color-primary);
+  color: #fff;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+.btn-primary:hover {
+  background: var(--color-primary-hover);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-1px);
+}
+.hero-scroll-hint {
+  position: absolute;
+  bottom: var(--space-10);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-faint);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  animation: bounce-down 2.5s ease-in-out infinite;
+}
+@keyframes bounce-down {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50%       { transform: translateX(-50%) translateY(6px); }
+}
+
+/* =============================================
+   ABOUT
+   ============================================= */
+.about {
+  padding-block: clamp(var(--space-16), 8vw, var(--space-24));
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-divider);
+  border-bottom: 1px solid var(--color-divider);
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(var(--space-10), 6vw, var(--space-20));
+  align-items: start;
+}
+.about-text p { margin-bottom: var(--space-4); color: var(--color-text-muted); }
+.about-text p:last-child { margin-bottom: 0; }
+.about-highlight {
+  margin-top: var(--space-5) !important;
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-primary-highlight);
+  border-left: 3px solid var(--color-primary);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted) !important;
+}
+.text-link {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.text-link:hover { color: var(--color-primary-hover); }
+
+.about-aside {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.stat-card {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5) var(--space-6);
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-4);
+  box-shadow: var(--shadow-sm);
+}
+.stat-number {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1;
+  flex-shrink: 0;
+}
+.stat-label {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+.gift-note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-gold-highlight);
+  border: 1px solid color-mix(in oklab, var(--color-gold) 25%, transparent);
+  border-radius: var(--radius-lg);
+  color: var(--color-gold);
+}
+.gift-note svg { flex-shrink: 0; margin-top: 2px; }
+.gift-note p {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  max-width: none;
+  margin: 0;
+}
+
+@media (max-width: 720px) {
+  .about-grid { grid-template-columns: 1fr; gap: var(--space-10); }
+  .stat-card { padding: var(--space-5) var(--space-6); }
+}
+
+/* =============================================
+   SECTION COMMON
+   ============================================= */
+.section-label {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: var(--space-3);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.section-label::before {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  height: 1px;
+  background: var(--color-gold);
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: var(--space-5);
+}
+
+/* =============================================
+   DIVIDER
+   ============================================= */
+.section-divider { padding-block: var(--space-8); }
+.section-divider .container {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: var(--color-divider);
+}
+.divider-ornament {
+  font-size: var(--text-xs);
+  color: var(--color-gold);
+  letter-spacing: 0.2em;
+}
+
+/* =============================================
+   READING LIST
+   ============================================= */
+.reading-list-section {
+  padding-block: clamp(var(--space-12), 6vw, var(--space-20));
+}
+
+/* =============================================
+   FILTER BAR
+   ============================================= */
+.filter-bar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: clamp(var(--space-10), 5vw, var(--space-16));
+  padding: var(--space-5) var(--space-6);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  z-index: 40;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: color-mix(in oklab, var(--color-surface) 92%, transparent);
+}
+
+/* Search */
+.search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.search-icon {
+  position: absolute;
+  left: var(--space-4);
+  color: var(--color-text-faint);
+  pointer-events: none;
+  flex-shrink: 0;
+}
+.search-input {
+  width: 100%;
+  padding: var(--space-3) var(--space-10) var(--space-3) calc(var(--space-4) + 16px + var(--space-3));
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+  -webkit-appearance: none;
+  appearance: none;
+}
+.search-input::placeholder { color: var(--color-text-faint); }
+.search-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-highlight);
+}
+/* Hide native clear button in webkit */
+.search-input::-webkit-search-cancel-button { display: none; }
+.search-clear {
+  position: absolute;
+  right: var(--space-3);
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+.search-clear:hover {
+  background: var(--color-surface-offset);
+  color: var(--color-text);
+}
+
+/* Filter groups */
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-2);
+  color: var(--color-text-muted);
+  transition: background var(--transition), color var(--transition),
+              border-color var(--transition), box-shadow var(--transition);
+  white-space: nowrap;
+  user-select: none;
+}
+.filter-btn:hover {
+  background: var(--color-surface-offset);
+  color: var(--color-text);
+  border-color: var(--color-primary);
+}
+.filter-btn.active {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
+.filter-btn.active:hover {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+/* Results counter */
+.filter-results {
+  font-size: var(--text-xs);
+  color: var(--color-text-faint);
+  max-width: none;
+  min-height: 1em;
+  transition: opacity 0.2s;
+}
+
+/* Empty state */
+.filter-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-20) var(--space-8);
+  color: var(--color-text-faint);
+  text-align: center;
+}
+.filter-empty p {
+  font-size: var(--text-base);
+  max-width: 32ch;
+  margin: 0;
+}
+
+/* Hidden items during filter — cover all elements using [hidden] */
+[hidden] {
+  display: none !important;
+}
+.reading-block.block-all-hidden {
+  display: none !important;
+}
+
+/* Highlight matching text */
+mark.search-highlight {
+  background: color-mix(in oklab, var(--color-gold) 22%, transparent);
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+/* Mobile filter bar adjustments */
+@media (max-width: 600px) {
+  .filter-bar {
+    padding: var(--space-4) var(--space-4);
+    gap: var(--space-3);
+    }
+  .filter-btn {
+    padding: var(--space-2) var(--space-3);
+    font-size: 0.7rem;
+  }
+  .filter-group--blocks { gap: var(--space-2); }
+}
+.section-header {
+  text-align: center;
+  margin-bottom: clamp(var(--space-12), 6vw, var(--space-20));
+}
+.section-header .section-label { justify-content: center; }
+.section-header .section-label::before { display: none; }
+.section-desc {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  max-width: 60ch;
+  margin-inline: auto;
+}
+.required-mark {
+  color: var(--color-gold);
+  font-weight: 700;
+}
+
+/* Reading Block */
+.reading-block {
+  margin-bottom: clamp(var(--space-16), 8vw, var(--space-24));
+}
+.reading-block:last-child { margin-bottom: 0; }
+.block-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+  padding-bottom: var(--space-6);
+  border-bottom: 2px solid var(--color-divider);
+}
+.block-number {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  color: var(--color-surface-offset-2);
+  line-height: 1;
+  flex-shrink: 0;
+  letter-spacing: -0.02em;
+}
+[data-theme="dark"] .block-number { color: var(--color-border); }
+.block-header-text { flex: 1; min-width: 0; }
+.block-curator {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: var(--space-2);
+}
+.block-title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+.block-desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  max-width: 65ch;
+}
+
+/* Empty block */
+.reading-block--empty .block-title { color: var(--color-text-muted); }
+.empty-block-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  padding: var(--space-16) var(--space-8);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-xl);
+  color: var(--color-text-faint);
+  text-align: center;
+}
+.empty-block-placeholder p {
+  font-size: var(--text-sm);
+  max-width: 30ch;
+  margin: 0;
+}
+
+/* Book List */
+.book-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.book-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5) var(--space-6);
+  transition: box-shadow var(--transition), border-color var(--transition),
+              transform var(--transition);
+}
+.book-item:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary-highlight);
+  transform: translateY(-1px);
+}
+.book-icon {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+.book-icon--book {
+  background: var(--color-primary-highlight);
+  border: 1px solid color-mix(in oklab, var(--color-primary) 22%, transparent);
+  color: var(--color-primary);
+}
+.book-icon--article {
+  background: var(--color-gold-highlight);
+  border: 1px solid color-mix(in oklab, var(--color-gold) 28%, transparent);
+  color: var(--color-gold);
+}
+.book-info { flex: 1; min-width: 0; }
+.book-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  flex-wrap: wrap;
+}
+
+/* Tags */
+.tag {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  padding: 2px 9px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.tag--book {
+  color: var(--color-primary);
+  background: var(--color-primary-highlight);
+  border: 1px solid color-mix(in oklab, var(--color-primary) 20%, transparent);
+}
+.tag--article {
+  color: var(--color-gold);
+  background: var(--color-gold-highlight);
+  border: 1px solid color-mix(in oklab, var(--color-gold) 22%, transparent);
+}
+.tag--method {
+  color: var(--color-text-muted);
+  background: var(--color-surface-offset);
+  border: 1px solid var(--color-border);
+  font-weight: 400;
+}
+
+.book-title {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.4;
+  margin-bottom: var(--space-1);
+  max-width: none;
+}
+.book-authors {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-2);
+  font-style: italic;
+}
+.book-note {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  max-width: none;
+}
+
+@media (max-width: 580px) {
+  .book-item { padding: var(--space-4) var(--space-5); }
+  .book-icon { width: 30px; height: 30px; }
+  .block-header { gap: var(--space-4); }
+  .block-number { font-size: var(--text-2xl); }
+}
+
+/* =============================================
+   QUOTE BANNER
+   ============================================= */
+.quote-banner {
+  background: var(--color-primary);
+  padding-block: clamp(var(--space-16), 8vw, var(--space-24));
+}
+.pull-quote {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+}
+.pull-quote p {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-style: italic;
+  color: #fff;
+  line-height: 1.35;
+  margin-bottom: var(--space-5);
+  max-width: none;
+}
+.pull-quote cite {
+  font-size: var(--text-sm);
+  font-style: normal;
+  color: rgba(255,255,255,0.65);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* =============================================
+   CONTACTS
+   ============================================= */
+.contacts {
+  padding-block: clamp(var(--space-16), 8vw, var(--space-24));
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-divider);
+}
+.contacts-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(var(--space-10), 6vw, var(--space-20));
+  align-items: center;
+}
+.contacts-inner > div > p {
+  color: var(--color-text-muted);
+  margin-top: var(--space-4);
+}
+.contact-card {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  box-shadow: var(--shadow-sm);
+}
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-lg);
+}
+.contact-item--link {
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid transparent;
+  transition: background var(--transition), border-color var(--transition),
+              box-shadow var(--transition);
+}
+.contact-item--link:hover {
+  background: var(--color-surface-offset);
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+.contact-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.contact-icon--tg {
+  background: transparent;
+}
+.contact-icon--hse {
+  background: var(--color-primary-highlight);
+  border: 1px solid color-mix(in oklab, var(--color-primary) 20%, transparent);
+  color: var(--color-primary);
+}
+.contact-icon--tg svg,
+.contact-icon--hse svg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.contact-icon--hse svg { width: 20px; height: 20px; }
+.contact-label {
+  font-size: var(--text-xs);
+  color: var(--color-text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  max-width: none;
+  margin-bottom: 2px;
+}
+.contact-value {
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  font-weight: 500;
+  max-width: none;
+  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+.contact-arrow {
+  margin-left: auto;
+  flex-shrink: 0;
+  color: var(--color-text-faint);
+  transition: color var(--transition), transform var(--transition);
+}
+.contact-item--link:hover .contact-arrow {
+  color: var(--color-primary);
+  transform: translate(2px, -2px);
+}
+
+@media (max-width: 680px) {
+  .contacts-inner { grid-template-columns: 1fr; }
+}
+
+/* =============================================
+   FOOTER
+   ============================================= */
+.footer {
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-divider);
+  padding-block: var(--space-8);
+}
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  text-align: center;
+}
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+.footer-copy {
+  font-size: var(--text-xs);
+  color: var(--color-text-faint);
+  max-width: none;
+}
+
+/* =============================================
+   SCROLL ANIMATIONS
+   ============================================= */
+.fade-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fade-up { opacity: 1; transform: none; transition: none; }
+}
+
+</style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-inner container">
+      <a href="#" class="logo" aria-label="На главную">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="4" y="5" width="17" height="23" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/>
+          <rect x="9" y="5" width="17" height="23" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/>
+          <line x1="13" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="13" y1="16" x2="21" y2="16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="13" y1="20" x2="18" y2="20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Весенняя школа · НИУ ВШЭ</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about" class="nav-link">О школе</a>
+        <a href="#reading-list" class="nav-link">Литература</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
+      </nav>
+
+      <button class="theme-toggle" data-theme-toggle aria-label="Переключить тему">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"><div class="hero-pattern"></div></div>
+      <div class="hero-inner container">
+        <div class="hero-eyebrow">Весенняя школа · НИУ ВШЭ · 2026</div>
+        <h1 class="hero-title" id="hero-title">
+          Рекомендованная<br><em>литература</em><br>к изучению
+        </h1>
+        <p class="hero-subtitle">
+          Персональная подборка книг и статей от преподавателей школы — подарок каждому участнику. Читайте в своём темпе после мероприятия.
+        </p>
+        <a href="#reading-list" class="btn-primary">Перейти к списку</a>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Листайте вниз</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-text">
+          <p class="section-label">О мероприятии</p>
+          <h2 class="section-title" id="about-title">Лаборатория проектирования образовательного опыта</h2>
+          <p>Весенняя школа прошла как двухдневное интенсивное образовательное событие для тех, кто хочет разобраться, как сегодня меняется образование и какую роль в этом играет педагогический дизайнер.</p>
+          <p>За два дня участники погружались в ключевые области работы педдизайнера: анализ образовательных задач и целевой аудитории, проектирование учебных решений, работа с контентом и ИИ-инструментами.</p>
+          <p>Программа сочетала лекции, мастер-классы, проектные задания и работу с реальными кейсами из школьного, университетского, онлайн-образования и корпоративного обучения.</p>
+          <p class="about-highlight">Участие в школе открывало возможность поступить на магистерскую программу <a href="https://www.hse.ru/ma/instructional-design/" target="_blank" rel="noopener" class="text-link">«Педагогический дизайн: теория и практика обучения»</a> НИУ ВШЭ на особых условиях.</p>
+        </div>
+        <div class="about-aside">
+          <div class="stat-card">
+            <span class="stat-number">2</span>
+            <span class="stat-label">дня интенсивной программы</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">6</span>
+            <span class="stat-label">тематических блоков</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">30+</span>
+            <span class="stat-label">рекомендованных источников</span>
+          </div>
+          <div class="gift-note">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><path d="M12 22V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg>
+            <p>Этот список — подарок участникам школы. Читайте и исследуйте в своём темпе.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <div class="container">
+        <div class="divider-line"></div>
+        <span class="divider-ornament">✦</span>
+        <div class="divider-line"></div>
+      </div>
+    </div>
+
+    <!-- READING LIST -->
+    <section class="reading-list-section" id="reading-list" aria-labelledby="list-title">
+      <div class="container">
+
+        <div class="section-header">
+          <h2 class="section-title" id="list-title">Список рекомендованной литературы</h2>
+          <p class="section-desc">Источники сгруппированы по блокам программы и подобраны преподавателями школы лично для вас.</p>
+        </div>
+
+        <!-- FILTER BAR -->
+        <div class="filter-bar" id="filter-bar" role="search" aria-label="Фильтр и поиск">
+
+          <!-- Search -->
+          <div class="search-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Поиск по названию, автору..."
+              autocomplete="off"
+              spellcheck="false"
+              aria-label="Поиск по названию или автору"
+            />
+            <button class="search-clear" id="search-clear" aria-label="Очистить поиск" hidden>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+            </button>
+          </div>
+
+          <!-- Type filter -->
+          <div class="filter-group" role="group" aria-label="Тип источника">
+            <button class="filter-btn active" data-filter-type="all">Все</button>
+            <button class="filter-btn" data-filter-type="book">Книги</button>
+            <button class="filter-btn" data-filter-type="article">Статьи</button>
+          </div>
+
+          <!-- Block filter -->
+          <div class="filter-group filter-group--blocks" role="group" aria-label="Фильтр по блоку">
+            <button class="filter-btn active" data-filter-block="all">Все блоки</button>
+            <button class="filter-btn" data-filter-block="1">01</button>
+            <button class="filter-btn" data-filter-block="2">02</button>
+            <button class="filter-btn" data-filter-block="3">03</button>
+            <button class="filter-btn" data-filter-block="4">04</button>
+            <button class="filter-btn" data-filter-block="5">05</button>
+            <button class="filter-btn" data-filter-block="6">06</button>
+          </div>
+
+          <!-- Results counter -->
+          <p class="filter-results" id="filter-results" aria-live="polite" aria-atomic="true"></p>
+        </div>
+
+        <!-- Empty state -->
+        <div class="filter-empty" id="filter-empty" hidden>
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <p>Ничего не найдено — попробуйте изменить запрос</p>
+        </div>
+
+        <!-- BLOCK 1 — Чернобай -->
+        <div class="reading-block" id="block-1">
+          <div class="block-header">
+            <div class="block-number">01</div>
+            <div class="block-header-text">
+              <p class="block-curator">Блок Е.В. Чернобай</p>
+              <h3 class="block-title">Педагогический дизайн: теории, модели, исследования</h3>
+              <p class="block-desc">Фундаментальные концепции и актуальные исследования в области педагогического дизайна — российская и зарубежная научная повестка.</p>
+            </div>
+          </div>
+          <ul class="book-list" role="list">
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Комплексное обучение · 4C/ID</span>
+                </div>
+                <p class="book-title">Десять шагов комплексного обучения: Четырёхкомпонентная модель дизайна обучения</p>
+                <p class="book-authors">Ван Мариенбор Й.Дж.Г., Киршнер П.А. · 2023</p>
+                <p class="book-note">Пер. с англ. Астана: Zerde Publishing. Системный подход к проектированию сложных образовательных программ с опорой на когнитивную архитектуру обучаемого.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Стили обучения · Цикл Колба</span>
+                </div>
+                <p class="book-title">Век живи — век учись. Найдите стиль обучения, подходящий именно вам</p>
+                <p class="book-authors">Петерсон К., Колб Д. · 2018</p>
+                <p class="book-note">Пер. с англ. Н. Брагиной. М.: Манн, Иванов и Фербер. Практическое развитие теории опытного обучения — как находить и использовать свой персональный стиль.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Проектирование образовательного опыта</span>
+                </div>
+                <p class="book-title">Проектирование образовательного опыта</p>
+                <p class="book-authors">Смыслова С. · 2022</p>
+                <p class="book-note">М.: Универсальный университет. Практический взгляд на создание образовательных продуктов в российском контексте — от замысла до реализации.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Мотивация · Культурно-деятельностный подход</span>
+                </div>
+                <p class="book-title">Порождение действия: культурно-деятельностный подход к мотивации человека</p>
+                <p class="book-authors">Патяева Е.Ю. · 2018</p>
+                <p class="book-note">М.: Смысл. Осмысление мотивации в деятельностном ключе — для тех, кто проектирует обучение с опорой на отечественную психологическую традицию.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Педагогический дизайн · Обзор исследований</span>
+                </div>
+                <p class="book-title">Педагогический дизайн: российская и зарубежная исследовательская повестка</p>
+                <p class="book-authors">Чернобай Е.В., Ефимова Е.А., Корешникова Ю.Н., Давлатова М.А. · 2022</p>
+                <p class="book-note">М.: НИУ ВШЭ. Обзор ключевых направлений исследований в педагогическом дизайне — точка входа в актуальную научную дискуссию.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--article" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--article">Статья</span>
+                  <span class="tag tag--method">Компетентностный профиль педдизайнера</span>
+                </div>
+                <p class="book-title">Кто такой педагогический дизайнер: компетентностный профиль и выбор модели подготовки</p>
+                <p class="book-authors">Чернобай Е.В., Лытаева М.А. · 2024</p>
+                <p class="book-note">Вопросы образования. Т. 2. № 3. С. 338–367. Актуальный анализ того, какими компетенциями должен обладать современный педагогический дизайнер.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--article" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--article">Статья</span>
+                  <span class="tag tag--method">Тренды исследований в педдизайне</span>
+                </div>
+                <p class="book-title">Research trends in instructional design and technology journals</p>
+                <p class="book-authors">Bodily R., Leary H., West R.E. · 2019</p>
+                <p class="book-note">British Journal of Educational Technology. Vol. 50. № 1. P. 64–79. Обзор трендов в исследованиях педагогического дизайна и образовательных технологий.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Теории инструктивного дизайна</span>
+                </div>
+                <p class="book-title">Instructional-design theories and models. Vol. II: A new paradigm of instructional theory</p>
+                <p class="book-authors">Reigeluth C.M. · 1999</p>
+                <p class="book-note">Mahwah, NJ: Lawrence Erlbaum Associates. Фундаментальный сборник теорий педагогического дизайна — обязательное чтение для тех, кто изучает дисциплину системно.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Мотивация в обучении</span>
+                </div>
+                <p class="book-title">Motivation in Education. Theory, Research and Applications</p>
+                <p class="book-authors">Schunk D., Meece J.L., Pintrich P.R. · 2014</p>
+                <p class="book-note">Pearson. Всестороннее академическое руководство по теориям мотивации применительно к образовательным контекстам.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--article" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--article">Статья</span>
+                  <span class="tag tag--method">Обратная связь в обучении</span>
+                </div>
+                <p class="book-title">The power of feedback</p>
+                <p class="book-authors">Hattie J., Timperley H. · 2007</p>
+                <p class="book-note">Review of Educational Research. Vol. 77. No. 1. P. 81–112. Одна из самых цитируемых работ об эффективности обратной связи — с моделью и конкретными рекомендациями для педагогов.</p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+
+        <!-- BLOCK 2 — Маджидов -->
+        <div class="reading-block" id="block-2">
+          <div class="block-header">
+            <div class="block-number">02</div>
+            <div class="block-header-text">
+              <p class="block-curator">Блок М.В. Маджидова</p>
+              <h3 class="block-title">Продуктовый менеджмент в образовании</h3>
+              <p class="block-desc">Книги о продуктовом мышлении, работе с пользователями и построении бизнес-моделей — применительно к образовательным продуктам.</p>
+            </div>
+          </div>
+          <ul class="book-list" role="list">
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Продуктовый менеджмент</span>
+                </div>
+                <p class="book-title">Вдохновлённые. Всё, что нужно знать продакт-менеджеру</p>
+                <p class="book-authors">Каган М.</p>
+                <p class="book-note">Библия продуктового мышления: как создавать технологические продукты, которые действительно нужны людям.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Customer Development</span>
+                </div>
+                <p class="book-title">Спроси маму. Как общаться с клиентами и подтвердить правоту своей бизнес-идеи, если все кругом врут</p>
+                <p class="book-authors">Фитцпатрик Р.</p>
+                <p class="book-note">Практическое руководство по custdev-интервью: как задавать правильные вопросы и получать честные ответы от пользователей.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Теория ограничений</span>
+                </div>
+                <p class="book-title">Цель</p>
+                <p class="book-authors">Голдратт Э.</p>
+                <p class="book-note">Классика системного мышления в формате бизнес-романа. Показывает, как находить и устранять ограничения системы — применимо к любому образовательному проекту.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Customer Development · Lean Startup</span>
+                </div>
+                <p class="book-title">4 шага к озарению</p>
+                <p class="book-authors">Бланк С.</p>
+                <p class="book-note">Основополагающая работа по методологии Customer Development — как тестировать гипотезы о продукте до его создания.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Продуктовый менеджмент</span>
+                </div>
+                <p class="book-title">Интерком по управлению продуктами</p>
+                <p class="book-authors">Трейнор Д.</p>
+                <p class="book-note">Сборник практических эссе о создании продуктов: приоритизация, онбординг, фичи и стратегия — коротко и по делу.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Customer Development</span>
+                </div>
+                <p class="book-title">Как создать продукт, который купят</p>
+                <p class="book-authors">Альварес С.</p>
+                <p class="book-note">Lean Customer Development на практике: как проводить исследования пользователей и строить продукты на основе реальных данных.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Поведенческий дизайн · Hook Model</span>
+                </div>
+                <p class="book-title">На крючке</p>
+                <p class="book-authors">Эяль Н.</p>
+                <p class="book-note">Модель формирования привычек в продуктах (Hook Model): триггер, действие, награда, инвестиция. Полезно для проектирования вовлекающего обучения.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Аналитика · Измерение эффективности</span>
+                </div>
+                <p class="book-title">Как измерить всё, что угодно</p>
+                <p class="book-authors">Хаббард Д.</p>
+                <p class="book-note">Методика измерения любых показателей, включая «неизмеримые». Незаменима для оценки эффективности образовательных программ.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Стратегия · Бизнес-моделирование</span>
+                </div>
+                <p class="book-title">Построение бизнес-моделей</p>
+                <p class="book-authors">Остервальдер А., Пинье И.</p>
+                <p class="book-note">Визуальный инструмент для описания, анализа и проектирования бизнес-моделей образовательных продуктов и организаций.</p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+
+        <!-- BLOCK 3 — Микрюков -->
+        <div class="reading-block" id="block-3">
+          <div class="block-header">
+            <div class="block-number">03</div>
+            <div class="block-header-text">
+              <p class="block-curator">Блок В.С. Микрюкова</p>
+              <h3 class="block-title">Инструменты творческого и системного мышления</h3>
+              <p class="block-desc">Методологии для генерации идей, решения нестандартных задач и системного анализа — от ТРИЗ до дизайн-мышления.</p>
+            </div>
+          </div>
+          <ul class="book-list" role="list">
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">JTBD</span>
+                </div>
+                <p class="book-title">«Когда кофе и капуста — конкуренты»</p>
+                <p class="book-authors"></p>
+                <p class="book-note">Введение в методологию Jobs To Be Done: как понять, для какой «работы» пользователь «нанимает» ваш продукт.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">ТРИЗ</span>
+                </div>
+                <p class="book-title">«Технология творческого мышления»</p>
+                <p class="book-authors"></p>
+                <p class="book-note">Классическое введение в ТРИЗ — теорию решения изобретательских задач. Системный подход к поиску нестандартных решений.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Латеральное мышление</span>
+                </div>
+                <p class="book-title">«Гениально»</p>
+                <p class="book-authors"></p>
+                <p class="book-note">Практические техники латерального мышления: как преодолевать шаблонное мышление и находить неожиданные решения.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Дизайн-мышление · Sprint</span>
+                </div>
+                <p class="book-title">«Спринт»</p>
+                <p class="book-authors"></p>
+                <p class="book-note">Методология Google Ventures: пятидневный процесс для проверки идей и решения сложных задач — мощный инструмент для образовательных проектов.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Дизайн-мышление</span>
+                </div>
+                <p class="book-title">«Придумай. Сделай. Сломай. Повтори»</p>
+                <p class="book-authors"></p>
+                <p class="book-note">Практическое руководство по дизайн-мышлению с набором инструментов и упражнений для итеративного создания образовательных продуктов.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">TOC · Теория ограничений</span>
+                </div>
+                <p class="book-title">«Теория ограничений Голдратта»</p>
+                <p class="book-authors"></p>
+                <p class="book-note">Системный подход к управлению и оптимизации процессов через поиск и устранение ключевых ограничений — применительно к образовательным организациям.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">CRAFT</span>
+                </div>
+                <p class="book-title">«CRAFT/ed»</p>
+                <p class="book-authors"></p>
+                <p class="book-note">Методология CRAFT для создания образовательного контента: структурированный подход к разработке и итерации учебных материалов.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Фрирайтинг · Творческое мышление</span>
+                </div>
+                <p class="book-title">«Гений внутри»</p>
+                <p class="book-authors"></p>
+                <p class="book-note">Техника фрирайтинга как инструмент активации внутреннего творческого ресурса. Полезно для генерации идей и работы с самосознанием.</p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+
+        <!-- BLOCK 4 — Давлатова -->
+        <div class="reading-block" id="block-4">
+          <div class="block-header">
+            <div class="block-number">04</div>
+            <div class="block-header-text">
+              <p class="block-curator">Блок М.А. Давлатовой</p>
+              <h3 class="block-title">ИИ в образовании и промпт-инжиниринг</h3>
+              <p class="block-desc">Как искусственный интеллект меняет образование и профессию педдизайнера — актуальные книги и исследования.</p>
+            </div>
+          </div>
+          <ul class="book-list" role="list">
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">ИИ в образовании</span>
+                </div>
+                <p class="book-title">Новые миры образования: трансформация обучения в эпоху ИИ</p>
+                <p class="book-authors">Хан С.</p>
+                <p class="book-note">Основатель Khan Academy о том, как ИИ радикально меняет возможности персонализации обучения и роль педагога.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">ИИ · Будущее образования</span>
+                </div>
+                <p class="book-title">ИИ-2041: десять образов нашего будущего</p>
+                <p class="book-authors">Ли К.-Ф., Цюфань Ч.</p>
+                <p class="book-note">Сборник научно-фантастических рассказов с аналитическими эссе: как ИИ изменит разные сферы жизни к 2041 году, в том числе образование.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--article" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--article">Статья</span>
+                  <span class="tag tag--method">Промпт-инжиниринг · Оценивание</span>
+                </div>
+                <p class="book-title">Промпт-инжиниринг как ключевая компетенция в образовании: сущность, особенности и подходы к оцениванию</p>
+                <p class="book-authors">Давлатова М.А., Сперанская М.В. · 2026</p>
+                <p class="book-note">Высшее образование в России. Т. 35. № 2. С. 53–73. Первое российское исследование о промпт-инжиниринге как образовательной компетенции.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--article" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--article">Статья</span>
+                  <span class="tag tag--method">Промпт-инжиниринг · 21st Century Skills</span>
+                </div>
+                <p class="book-title">Prompt engineering as a new 21st century skill</p>
+                <p class="book-authors">Federiakin D. et al. · 2024</p>
+                <p class="book-note">Frontiers in Education. Т. 9. С. 1366434. Обоснование промпт-инжиниринга как навыка XXI века — с концептуальным анализом и образовательными импликациями.</p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+
+        <!-- BLOCK 5 — Пащенко (пусто) -->
+        <div class="reading-block" id="block-5">
+          <div class="block-header">
+            <div class="block-number">05</div>
+            <div class="block-header-text">
+              <p class="block-curator">Блок Т.В. Пащенко</p>
+              <h3 class="block-title">Нейронаука и психология обучения</h3>
+              <p class="block-desc">Как работает мозг, когда учится, и чем человеческое обучение превосходит машинное — научная основа педагогического проектирования.</p>
+            </div>
+          </div>
+          <ul class="book-list" role="list">
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Научпоп · Нейронаука обучения</span>
+                </div>
+                <p class="book-title">Как мы учимся. Почему мозг учится лучше, чем любая машина... пока</p>
+                <p class="book-authors">Деан С. · 2020</p>
+                <p class="book-note">М.: Бомбора. Научно-популярное, но глубокое издание о механизмах обучения с точки зрения нейронауки и когнитивной психологии. Как мозг усваивает знания, формирует навыки и почему человеческое обучение до сих пор превосходит машинное.</p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+
+        <!-- BLOCK 6 — Стремилова -->
+        <div class="reading-block" id="block-6">
+          <div class="block-header">
+            <div class="block-number">06</div>
+            <div class="block-header-text">
+              <p class="block-curator">Блок Е.К. Стремиловой</p>
+              <h3 class="block-title">Результато-ориентированное обучение и таксономии</h3>
+              <p class="block-desc">Классические и переработанные модели целеполагания — основа для проектирования измеримых образовательных результатов.</p>
+            </div>
+          </div>
+          <ul class="book-list" role="list">
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">OBE · Результато-ориентированное обучение</span>
+                </div>
+                <p class="book-title">Outcome-based education: Critical issues and answers</p>
+                <p class="book-authors">Spady W.G. · 1994</p>
+                <p class="book-note">American Association of School Administrators. Основополагающая работа по результато-ориентированному образованию (OBE) — методологии, ставящей образовательные результаты в центр проектирования.</p>
+              </div>
+            </li>
+
+            <li class="book-item">
+              <div class="book-icon book-icon--book" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div class="book-info">
+                <div class="book-meta">
+                  <span class="tag tag--book">Книга</span>
+                  <span class="tag tag--method">Таксономия Блума · Пересмотренная редакция</span>
+                </div>
+                <p class="book-title">A taxonomy for learning, teaching, and assessing: A revision of Bloom's taxonomy of educational objectives</p>
+                <p class="book-authors">Anderson L.W., Krathwohl D.R., Bloom B.S. · 2001</p>
+                <p class="book-note">Longman (Complete ed.). Актуальная пересмотренная редакция таксономии Блума — теперь с глаголами действия и двухмерной матрицей целей. Стандарт современного педагогического дизайна.</p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-banner" aria-label="Цитата">
+      <div class="container">
+        <blockquote class="pull-quote">
+          <p>«Образование — это не заполнение ведра, а разжигание огня.»</p>
+          <cite>— Уильям Батлер Йейтс</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts-inner">
+        <div>
+          <p class="section-label">Связь</p>
+          <h2 class="section-title" id="contacts-title">Магистратура НИУ ВШЭ</h2>
+          <p>Хотите узнать больше о программе «Педагогический дизайн: теория и практика обучения»? Следите за нашим Telegram-каналом или посетите сайт программы.</p>
+        </div>
+        <div class="contact-card">
+
+          <a href="https://t.me/peddesign_hse" target="_blank" rel="noopener" class="contact-item contact-item--link">
+            <div class="contact-icon contact-icon--tg" aria-hidden="true">
+              <!-- Official Telegram logo -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="12" cy="12" r="12" fill="#229ED9"/>
+                <path d="M5.11 11.74c3.71-1.62 6.19-2.68 7.44-3.2 3.54-1.47 4.28-1.73 4.76-1.74.1 0 .34.02.49.16.13.11.16.27.18.38.02.1.04.33.02.51-.22 2.33-1.19 7.99-1.68 10.6-.21 1.1-.62 1.47-1.01 1.51-.86.08-1.51-.57-2.34-1.12-1.3-.85-2.03-1.38-3.29-2.21-1.46-.96-.51-1.49.32-2.35.22-.23 3.99-3.66 4.07-3.97.01-.04.01-.18-.07-.26s-.19-.05-.27-.03c-.12.03-1.93 1.23-5.46 3.6-.52.36-.98.53-1.4.52-.46-.01-1.35-.26-2.01-.48-.81-.27-1.45-.41-1.39-.87.03-.24.36-.49 1-.74z" fill="#fff"/>
+              </svg>
+            </div>
+            <div>
+              <p class="contact-label">Telegram-канал</p>
+              <p class="contact-value">@peddesign_hse</p>
+            </div>
+            <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+
+          <a href="https://www.hse.ru/ma/instructional-design/" target="_blank" rel="noopener" class="contact-item contact-item--link">
+            <div class="contact-icon contact-icon--hse" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">Сайт программы</p>
+              <p class="contact-value">hse.ru/ma/instructional&#8209;design</p>
+            </div>
+            <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="4" y="5" width="17" height="23" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/>
+          <rect x="9" y="5" width="17" height="23" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/>
+          <line x1="13" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="13" y1="16" x2="21" y2="16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="13" y1="20" x2="18" y2="20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Весенняя школа · НИУ ВШЭ · 2026</span>
+      </div>
+      <p class="footer-copy">Рекомендованная литература — подарок участникам программы</p>
+    </div>
+  </footer>
+
+  <script>
+// ── Theme toggle ──────────────────────────────────────────
+(function () {
+  const toggle = document.querySelector('[data-theme-toggle]');
+  const root = document.documentElement;
+  let current = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light';
+  root.setAttribute('data-theme', current);
+
+  function updateIcon(theme) {
+    if (!toggle) return;
+    toggle.innerHTML = theme === 'dark'
+      ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+      : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    toggle.setAttribute('aria-label', 'Переключить тему (' + (current === 'dark' ? 'светлая' : 'тёмная') + ')');
+  }
+
+  updateIcon(current);
+
+  if (toggle) {
+    toggle.addEventListener('click', () => {
+      current = current === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', current);
+      updateIcon(current);
+    });
+  }
+})();
+
+// ── Header scroll behaviour ───────────────────────────────
+(function () {
+  const header = document.getElementById('header');
+  if (!header) return;
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+  }, { passive: true });
+})();
+
+// ── Fade-up scroll animations ─────────────────────────────
+(function () {
+  // Skip animation on slow connections or low-end devices
+  const prefersReduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReduced) return;
+
+  const targets = document.querySelectorAll(
+    '.book-item, .stat-card, .reading-block, .about-text, .about-aside, .contacts-inner > *, .section-header'
+  );
+  targets.forEach(el => el.classList.add('fade-up'));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        // Small stagger for book items within same block
+        const siblings = entry.target.closest('.book-list')?.querySelectorAll('.book-item');
+        if (siblings) {
+          const idx = Array.from(siblings).indexOf(entry.target);
+          entry.target.style.transitionDelay = (idx * 60) + 'ms';
+        }
+        entry.target.classList.add('visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+
+  targets.forEach(el => io.observe(el));
+})();
+
+// ── Filter + Search logic ───────────────────────────────
+(function () {
+  // ---- Element refs ----
+  const items        = Array.from(document.querySelectorAll('.book-item'));
+  const blocks       = Array.from(document.querySelectorAll('.reading-block'));
+  const typeBtns     = Array.from(document.querySelectorAll('[data-filter-type]'));
+  const blockBtns    = Array.from(document.querySelectorAll('[data-filter-block]'));
+  const searchInput  = document.getElementById('search-input');
+  const searchClear  = document.getElementById('search-clear');
+  const resultsEl    = document.getElementById('filter-results');
+  const emptyEl      = document.getElementById('filter-empty');
+
+  if (!searchInput) return; // filter bar not present
+
+  // ---- Tag each item with data-type and data-block on init ----
+  items.forEach(item => {
+    const typeTag = item.querySelector('.tag--book') ? 'book'
+                  : item.querySelector('.tag--article') ? 'article'
+                  : 'other';
+    item.dataset.type = typeTag;
+
+    const blockEl = item.closest('.reading-block');
+    item.dataset.block = blockEl ? blockEl.id.replace('block-', '') : '0';
+
+    // Cache original text nodes for search highlight restore
+    const titleEl   = item.querySelector('.book-title');
+    const authorEl  = item.querySelector('.book-authors');
+    if (titleEl)  titleEl.dataset.original  = titleEl.textContent;
+    if (authorEl) authorEl.dataset.original = authorEl.textContent;
+  });
+
+  // ---- State ----
+  let activeType  = 'all';
+  let activeBlock = 'all';
+  let searchQuery = '';
+
+  // ---- Highlight helper ----
+  function highlight(el, query) {
+    if (!el) return;
+    const orig = el.dataset.original || el.textContent;
+    if (!query) {
+      el.textContent = orig;
+      return;
+    }
+    const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = new RegExp('(' + escaped + ')', 'gi');
+    el.innerHTML = orig.replace(re, '<mark class="search-highlight">$1</mark>');
+  }
+
+  // ---- Main filter function ----
+  function applyFilters() {
+    const q = searchQuery.trim().toLowerCase();
+    let visibleCount = 0;
+
+    items.forEach(item => {
+      const matchType  = activeType  === 'all' || item.dataset.type  === activeType;
+      const matchBlock = activeBlock === 'all' || item.dataset.block === activeBlock;
+
+      let matchSearch = true;
+      if (q) {
+        const titleText  = (item.querySelector('.book-title')?.dataset.original  || '').toLowerCase();
+        const authorText = (item.querySelector('.book-authors')?.dataset.original || '').toLowerCase();
+        matchSearch = titleText.includes(q) || authorText.includes(q);
+      }
+
+      const visible = matchType && matchBlock && matchSearch;
+      item.hidden = !visible;
+
+      if (visible) {
+        visibleCount++;
+        // Force fade-up animation to show — IntersectionObserver won't re-fire
+        // for elements that were already observed but then hidden/reshown
+        item.classList.add('visible');
+        // Apply highlight to visible items
+        highlight(item.querySelector('.book-title'),   q);
+        highlight(item.querySelector('.book-authors'), q);
+      } else {
+        // Restore original text in hidden items
+        const titleEl  = item.querySelector('.book-title');
+        const authorEl = item.querySelector('.book-authors');
+        if (titleEl)  titleEl.textContent = titleEl.dataset.original  || titleEl.textContent;
+        if (authorEl) authorEl.textContent = authorEl.dataset.original || authorEl.textContent;
+      }
+    });
+
+    // Show/hide entire blocks
+    blocks.forEach(block => {
+      const blockNum = block.id.replace('block-', '');
+      // If block is filtered out by block filter, hide it entirely
+      if (activeBlock !== 'all' && blockNum !== activeBlock) {
+        block.classList.add('block-all-hidden');
+        return;
+      }
+      // Otherwise hide block only if all its items are hidden
+      const blockItems = Array.from(block.querySelectorAll('.book-item'));
+      const anyVisible = blockItems.some(i => !i.hidden);
+      block.classList.toggle('block-all-hidden', !anyVisible);
+    });
+
+    // Counter
+    const total = items.length;
+    resultsEl.textContent = q || activeType !== 'all' || activeBlock !== 'all'
+      ? 'Показано: ' + visibleCount + ' из ' + total
+      : '';
+
+    // Empty state
+    emptyEl.hidden = visibleCount > 0;
+  }
+
+  // ---- Type filter buttons ----
+  typeBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      typeBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeType = btn.dataset.filterType;
+      applyFilters();
+    });
+  });
+
+  // ---- Block filter buttons ----
+  blockBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      blockBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeBlock = btn.dataset.filterBlock;
+      applyFilters();
+    });
+  });
+
+  // ---- Search input (debounced 200ms) ----
+  let debounceTimer;
+  searchInput.addEventListener('input', () => {
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(() => {
+      searchQuery = searchInput.value;
+      searchClear.hidden = !searchQuery;
+      applyFilters();
+    }, 200);
+  });
+
+  // ---- Clear button ----
+  searchClear.addEventListener('click', () => {
+    searchInput.value = '';
+    searchQuery = '';
+    searchClear.hidden = true;
+    searchInput.focus();
+    applyFilters();
+  });
+
+  // ---- Initial run ----
+  applyFilters();
+})();
+
+// ── Smooth active nav link highlight ─────────────────────
+(function () {
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(link => {
+          link.style.color = link.getAttribute('href') === '#' + entry.target.id
+            ? 'var(--color-primary)'
+            : '';
+        });
+      }
+    });
+  }, { rootMargin: '-40% 0px -50% 0px' });
+
+  sections.forEach(s => io.observe(s));
+})();
+
+</script>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
